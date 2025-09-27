@@ -238,30 +238,8 @@ src/
 - ✅ Normas APA aplicadas
 - ✅ Redacción en tercera persona del singular
 
-## Contribución
 
-1. Fork el proyecto
-2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
 
-## Licencia
-
-Este proyecto está bajo la Licencia MIT. Ver el archivo [LICENSE](LICENSE) para más detalles.
-
-## Contacto
-
-- **Desarrollador**: [Tu Nombre]
-- **Email**: tu.email@ejemplo.com
-- **GitHub**: [@tu-usuario](https://github.com/tu-usuario)
-
-## Agradecimientos
-
-- Ionic Framework por la plataforma de desarrollo
-- Angular por el framework de frontend
-- Capacitor por la integración nativa
-- Comunidad de desarrolladores por el apoyo
 
 ---
 
